@@ -1,0 +1,97 @@
+#d1{
+    border: 3px solid;
+    border-color: white;
+    background-color: grey;
+    width: 1000px;
+    height: 420px;
+    position: relative;
+}
+nav{
+    background-color: grey;
+    font-size: small;
+    border: 3px solid;
+    width: 1000px;
+    height: 15px;
+    border-color: white;
+    position: relative;
+}
+ol{
+    list-style: none;
+}
+ol>li{
+    position:absolute;
+    top: 0%;
+    left: 0%;
+}
+ol>li+li{
+    position: absolute;
+    left: 6%;
+}
+ol>li+li+li{
+    position: absolute;
+    left: 14%;
+}
+ol>li+li+li+li{
+    position: absolute;
+    left: 20%;
+}
+ol>li+li+li+li+li{
+    position: absolute;
+    left: 25%;
+}
+ol>li+li+li+li+li+li{
+    position: absolute;
+    left: 32%;
+}
+ol>li+li+li+li+li+li+li{
+    position: absolute;
+    left: 38%;
+}
+ol>li+li+li+li+li+li+li+li{
+    position: absolute;
+    left: 46%;
+}
+ol>li+li+li+li+li+li+li+li+li{
+    position: absolute;
+    left: 48%;
+}
+#d2{
+    border: 3px solid;
+    width: 190px;
+    height: 400px;
+    background-color: white;
+    border-color: white;
+    position:absolute;
+    left: 1%;
+
+}
+img{
+    text-align: center;
+    width: 187px;
+    height: 150px;
+    border: 2px solid;
+    border-color: white;
+}
+aside{
+    position: absolute;
+    left: 25%;
+}
+#i1{
+    width: 500px;
+    border: none;
+}
+p{
+    font-size: smaller;
+}
+blockquote{
+    font-size: small;
+    width: 400px;
+}
+button{
+    border-radius: 100px;
+    background-color: blue;
+    color: white;
+}
+.l1{
+    background-color: rgb(173, 135, 209);
+}

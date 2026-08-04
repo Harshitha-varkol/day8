@@ -1,0 +1,15 @@
+section{
+    border:2px solid;
+    width: 1000px;
+    height: 45px;
+    overflow-x: hidden;
+    overflow-x: scroll;
+}
+p{
+    width: 500%;
+}
+#i1{
+    background-image: linear-gradient(red,yellow,green,blue);
+    color: transparent;
+    background-clip: text;
+}

@@ -1,0 +1,50 @@
+div{
+    border: 2px solid;
+    width: 100px;
+    height: 100px;
+    background-color: black;
+}
+section{
+    border: 2px solid;
+    width: 400px;
+    height: 400px;
+    position: relative;
+}
+#d1{
+    border: 2px solid;
+    width: 100px;
+    height: 100px;
+    background-color:lightpink;
+    /* position: static;
+    top:10%;
+    left: 20%;
+    right: 20%;
+    bottom: 30%; */
+}
+#d2{
+    border: 2px solid;
+    width: 100px;
+    height: 100px;
+    background-color: cadetblue;
+    position: absolute;
+    top: 0%;
+    right: 50%;
+}
+#d3{
+    border: 2px solid;
+    width: 100px;
+    height: 100px;
+    background-color:burlywood;
+    position: absolute;
+    top: 0%;
+    right: 0%;
+}
+nav{
+    border: 2px solid;
+    height: 50px;
+    background-color: chocolate;
+    /* position: fixed;
+    width: 1000px; */
+    position: sticky;
+    top:0%
+}

@@ -1,0 +1,25 @@
+nav{
+    border: 2px solid;
+    height: 50px;
+    
+}
+ol{
+    list-style: none;
+    position: relative;
+}
+ol>li+li{
+   position: absolute;
+   top:0%; 
+   left: 30%;
+}
+ol>li+li+li{
+    position: absolute;
+    left: 50%;
+}
+div{
+    border: 2px solid;
+    width: 1000px;
+    height: 30px;
+    overflow-x: hidden;
+    overflow-x: scroll;
+}
